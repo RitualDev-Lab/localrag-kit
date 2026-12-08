@@ -177,6 +177,15 @@ Open `http://127.0.0.1:8000` in your browser to access the interactive web conso
 
 ---
 
+## ⚙️ Configuration
+
+Configure local Ollama host/models or storage paths via environment variables:
+
+```bash
+export OLLAMA_HOST=http://127.0.0.1:11434
+export LOCALRAG_DB_PATH=.localrag/index.sqlite
+```
+
 ## 🛠️ CLI Command Reference
 
 | Command | Description | Example |

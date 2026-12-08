@@ -5,27 +5,36 @@ build-backend = "hatchling.build"
 [project]
 name = "localrag-kit"
 version = "0.1.0"
-description = "100% offline, privacy-first local RAG search and chat engine for documents and codebases."
+description = "Offline, privacy-first local RAG search & hybrid retrieval engine in Python (SQLite, Ollama, FastAPI)."
 readme = "README.md"
 requires-python = ">=3.10"
 license = "MIT"
 authors = [
     { name = "RitualDev Lab", email = "developer@ritualdev.in" },
 ]
-keywords = ["local-rag",
+keywords = [
+    "local-rag",
     "offline-rag",
+    "rag",
     "private-ai",
     "sqlite-vec",
     "document-search",
     "codebase-rag",
     "local-embeddings",
-    "privacy-first"]
+    "privacy-first",
+    "ollama",
+    "hybrid-search",
+    "bm25",
+    "vector-search",
+    "fastapi",
+    "python-sdk"
+]
 
 classifiers = [
     "Development Status :: 4 - Beta",
     "Intended Audience :: Developers",
     "Intended Audience :: Information Technology",
-    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
     "Programming Language :: Python :: 3",
     "Programming Language :: Python :: 3.10",
     "Programming Language :: Python :: 3.11",
