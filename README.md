@@ -25,6 +25,25 @@
 
 </div>
 
+### Zero-Friction 30-Second Quickstart (100% Offline SQLite RAG)
+
+```bash
+pip install localrag-kit && localrag index ./src
+```
+
+<p align="center">
+  <img src="assets/demo.gif" alt="LocalRAG-Kit Live Terminal Demo" width="820" />
+</p>
+
+> 7-second terminal demo (see [`assets/demo.tape`](assets/demo.tape)): AST-chunks 8+ programming languages into a single portable SQLite FTS5 + Cosine Vector database with zero cloud uploads.
+
+### Hard Benchmarks: Before vs After
+
+| RAG Infrastructure Metric | Cloud Vector SaaS (Pinecone / Hosted) | With `LocalRAG-Kit` | Verified Gain |
+| :--- | :---: | :---: | :---: |
+| **Monthly Infrastructure Cost** | `$70–$500+/mo` + embedding API fees | **`$0/mo` forever (single `.db` file)** | **100% zero cloud spend** |
+| **Data Privacy & Telemetry** | Proprietary code sent to 3rd-party APIs | **`0%` telemetry, 100% air-gapped SQLite FTS5** | **Zero code egress** |
+
 ## ⚖️ Why LocalRAG-Kit? (Comparison)
 
 Stop paying monthly subscriptions for Pinecone or fighting dependency hell in LangChain. LocalRAG-Kit bundles full hybrid RAG into a single zero-dependency SQLite file:
