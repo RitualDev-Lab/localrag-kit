@@ -37,6 +37,10 @@ jobs:
         run: |
           python -m build
           python -m twine check dist/*
+          python -m venv /tmp/localrag-verify
+          /tmp/localrag-verify/bin/pip install dist/*.whl
+          /tmp/localrag-verify/bin/python -c "import localrag; print('Verified clean-venv localrag:', getattr(localrag, '__version__', 'ok'))"
+          /tmp/localrag-verify/bin/localrag --help >/dev/null
 
       - name: Publish to PyPI
         uses: pypa/gh-action-pypi-publish@7245906fb61fa33a13554f9d5fb856fe61758086 # release/v1
