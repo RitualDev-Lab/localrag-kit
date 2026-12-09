@@ -9,7 +9,7 @@
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10+-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/downloads/)
 [![Storage: Pure SQLite](https://img.shields.io/badge/Storage-SQLite%20+%20FTS5%20+%20Vectors-003B57?style=for-the-badge&logo=sqlite&logoColor=white)](https://github.com/RitualDev-Lab/localrag-kit)
 [![Tests Passing](https://img.shields.io/badge/Tests-31%20Passing-brightgreen?style=for-the-badge&logo=pytest&logoColor=white)](tests/)
-[![Telemetry: 0%](https://img.shields.io/badge/Telemetry-0%25%20(100%25%20Private)-brightgreen?style=for-the-badge&logo=shield&logoColor=white)](https://github.com/RitualDev-Lab/localrag-kit)
+[![Telemetry: 0%](https://img.shields.io/badge/Telemetry-Local--First-brightgreen?style=for-the-badge&logo=shield&logoColor=white)](https://github.com/RitualDev-Lab/localrag-kit)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](LICENSE)
 [![Featured on DevShelf](https://img.shields.io/badge/Featured%20on-DevShelf-7928CA?style=for-the-badge&logo=googlechrome&logoColor=white)](https://ritualdev-lab.github.io/DevShelf/)
 
@@ -25,10 +25,13 @@
 
 </div>
 
-### Zero-Friction 30-Second Quickstart (100% Offline SQLite RAG)
+### Zero-Friction 30-Second Quickstart (Local SQLite RAG)
 
 ```bash
+# Project/global install:
 pip install localrag-kit && localrag index ./src
+# Or run once without installing globally:
+uvx --from localrag-kit localrag index ./src
 ```
 
 <p align="center">
