@@ -5,7 +5,7 @@ build-backend = "hatchling.build"
 [project]
 name = "localrag-kit"
 version = "0.1.0"
-description = "Offline, privacy-first local RAG search & hybrid retrieval engine in Python (SQLite, Ollama, FastAPI)."
+description = "Offline local RAG search & hybrid retrieval engine in Python (SQLite-vec, BM25, Ollama, FastAPI)."
 readme = "README.md"
 requires-python = ">=3.10"
 license = "MIT"
@@ -15,8 +15,6 @@ authors = [
 keywords = [
     "local-rag",
     "offline-rag",
-    "rag",
-    "private-ai",
     "sqlite-vec",
     "document-search",
     "codebase-rag",
@@ -26,8 +24,7 @@ keywords = [
     "hybrid-search",
     "bm25",
     "vector-search",
-    "fastapi",
-    "python-sdk"
+    "fastapi"
 ]
 
 classifiers = [
